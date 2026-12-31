@@ -67,6 +67,8 @@ MinePilot = user-facing app, playground, model workflow, and hosted product
 
 MinePilot should consume CraftDAG. CraftDAG should not depend on MinePilot.
 
+For a look at how MinePilot renders Minecraft worlds in a mobile browser, see [How to Fit 100 Million Blocks into a Mobile Browser](https://www.bmpi.dev/en/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/) · [中文版](https://www.bmpi.dev/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/).
+
 ## Early non-goals
 
 - no live Minecraft bot
